@@ -1,0 +1,16 @@
+[tools]
+
+[env]
+
+[tasks.dev]
+description = "Start development server"
+run = "echo 'Development server starting...'"
+
+[tasks.dev]
+description = "Dev task"
+run = "echo 'Running dev...'"
+
+[tasks.test]
+description = "Test task"
+run = "echo 'Running test...'"
+
